@@ -1,4 +1,6 @@
 # Docker Setup
+since version 1.0.3 I have uploaded docker images for alpine linux distro and raspberry pi distro to docker hub. 
+
 ## On Windows - using Docker Desktop
 
 Windows Defender Firewall with Advanced Security, the following rule needs to be created:
