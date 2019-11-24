@@ -1,6 +1,6 @@
 For **smartthings-mqtt-bridge** to work, you must install a message broker.
 
-## MQTT Broker
+## MQTT broker
 Mosquitto is a common broker which works on many platforms.  
 use google to find more details about setting up your message broker.
 
