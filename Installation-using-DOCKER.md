@@ -1,5 +1,5 @@
 # Docker Setup
-since version 1.0.3 I have uploaded docker images for alpine linux distro and raspberry pi distro to docker hub. 
+Since version 1.0.3 docker images have been uploaded for alpine linux distro, and raspberry pi distro, to docker hub. 
 
 ## On Windows - using Docker Desktop
 
