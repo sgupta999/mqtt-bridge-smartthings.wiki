@@ -6,11 +6,11 @@ You may choose to define custom attriutes for handling functionality beyond stan
 
 Within the **MBS - SmartApp** you describe a capability map and specify which attribute(s) (and corresponding event(s)), the SmartApp will subscribe to.
 
+## ST to MQTT
+
 For every event Smartthings generates a [device][attribute][command] event package that the SmartApp is subscribed to and sends it to the **mbs-server**.
 
 The **devices.yml** config file maintains a mapping of [device][attribute][command] to the MQTT [topic][payload] to be published.
-
-## ST to MQTT
 
 Once the server receives the event from Smartthings, if the device is in the (devices.yml) config file it uses the mapping to publish to MQTT broker. 
 
