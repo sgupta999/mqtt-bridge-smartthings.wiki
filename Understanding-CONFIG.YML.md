@@ -42,14 +42,14 @@ mqtt:
 
 
 ```
+## keywords
+**port number:** this is the port number used to communicate with the smartthings hub.  This must match the setting in the **MQTT Bridge **device created in smartthings.
 
-port number: this is the port number used to communicate with the smartthings hub.  This must match the setting in the **MQTT Bridge **device created in smartthings.
+**host:** this is the address of the MQTT broker.  If you used mosquitto, it will be the IP address where mosquitto is running. NOTE: the prefix has mqtt:// and the port is included.
 
-host: this is the address of the MQTT broker.  If you used mosquitto, it will be the IP address where mosquitto is running. NOTE: the prefix has mqtt:// and the port is included.
+**username/password:** if you set up your MQTT bridge with a user name and password, for sending MQTT messages, this needs to be entered here.  NOTE both are case sensitive.
 
-username/password: if you set up your MQTT bridge with a user name and password, for sending MQTT messages, this needs to be entered here.  NOTE both are case sensitive.
+**loglevel:** outputs to the log file with various detail based upon the setting
 
-loglevel: outputs to the log file with various detail based upon the setting
-
-deviceconfig: is true or false; it tells **smarththings-mqtt-broker** to use the **devices.yml** file
+**deviceconfig:** is true or false; it tells **smarththings-mqtt-broker** to use the **devices.yml** file
 
