@@ -1,4 +1,4 @@
-*[Introduction](https://github.com/sgupta999/mqtt-bridge-smartthings/wiki/Introduction)
+*[Introduction]https://github.com/sgupta999/mqtt-bridge-smartthings/wiki/Introduction
   *[MQTT Bridge to SmartThings (MBS)](https://github.com/sgupta999/mqtt-bridge-smartthings/wiki/MQTT-Bridge-to-SmartThings-%5BMBS%5D)
   *[MQTT Events Flow](https://github.com/sgupta999/mqtt-bridge-smartthings/wiki/MQTT-Events-Flow)
   *[Key functions](https://github.com/sgupta999/mqtt-bridge-smartthings/wiki/Key-functions)
